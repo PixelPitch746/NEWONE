@@ -1,0 +1,6 @@
+{
+  "name": "Chronos Booth",
+  "description": "An AI-powered time-travel photo booth. Capture your face and travel through historical eras.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["image_generation"]
+}
